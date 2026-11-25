@@ -1,8 +1,8 @@
 import { useState } from 'react';
 import {
-  Box, ChevronDown, Download, FolderOpen, Gamepad2, Gauge, Grid2X2,
+  Box, ChevronDown, Download, Gamepad2, Gauge, Grid2X2,
   HardDrive, Home, Library, MoreHorizontal, Plus, Play, Settings,
-  Shield, Sparkles, Sword, UserRound, X
+  Shield, Sparkles, Sword, X
 } from 'lucide-react';
 
 const versions = ['1.21.4', '1.21.1', '1.20.6', '1.20.1'];

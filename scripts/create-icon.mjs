@@ -1,6 +1,5 @@
 import { mkdir, writeFile } from 'node:fs/promises';
 
-// Small valid 1x1 ICO used as a build-safe fallback icon for Windows.
 const dib = Buffer.alloc(40 + 4 + 4);
 dib.writeUInt32LE(40, 0);
 dib.writeInt32LE(1, 4);
